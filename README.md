@@ -17,11 +17,19 @@ I enjoy working with data, identifying trends, analysing business performance, a
 
 ### 📊 Featured Projects
 
-**1. Financial Performance Analysis – Power BI**
+**1. FinSight – Financial Performance Analysis**
+
+A Power BI financial analytics project analysing revenue, profitability, operating expenses, and departmental performance for a fictional FMCG distribution business.
+
+**Tools:** Microsoft Excel, Power BI, Power Query, DAX.
+
+**Steps:**
 - Prepared and modelled financial transaction data.
 - Developed DAX measures for financial reporting.
 - Analysed revenue, profitability and operating expenses.
 - Built an interactive executive dashboard.
+
+[View Project Repository](https://github.com/Horiolla/FinSight-Financial-Performance-Analysis)
 
 **More projects coming soon!**
 
