@@ -48,5 +48,10 @@ Expanding my analytical capabilities through practical projects, continuous lear
 ### 🤝 Let's Connect
 
 I'm open to opportunities, collaborations and conversations around Data Analytics and Business Intelligence.
+### Let's Connect
 
+I'm open to opportunities, collaborations, and conversations around Data Analytics and Business Intelligence.
+
+- **Email:** [shokoyadaniel1@outlook.com](mailto:shokoyadaniel1@outlook.com)
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/daniel-shokoya-912398449)
 
