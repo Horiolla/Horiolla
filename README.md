@@ -10,7 +10,8 @@ I enjoy working with data, identifying trends, analysing business performance, a
 
 - **Data Analysis:** Microsoft Excel
 - **Business Intelligence:** Microsoft Power BI
-- **Data Transformation:** Power Query, SQL
+- **Data Transformation:** Power Query
+- **Database Querying:** SQL
 - **Data Modelling & Calculations:** DAX
 - **Programming:** JavaScript
 
